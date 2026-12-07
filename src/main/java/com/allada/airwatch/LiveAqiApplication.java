@@ -7,6 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class LiveAqiApplication {
 
     public static void main(String[] args) {
+
         SpringApplication.run(LiveAqiApplication.class, args);
     }
 
