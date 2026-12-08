@@ -17,3 +17,7 @@ management:
     web:
       exposure:
         include: health
+
+airwatch:
+  uba:
+    base-url: https://luftdaten.umweltbundesamt.de/api-proxy
